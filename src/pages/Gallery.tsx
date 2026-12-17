@@ -27,10 +27,10 @@ const GalleryPage = () => {
       title: 'Surya Green Estate Kaziranga', 
       location: 'Kaziranga',
       cat: 'Plots',
-      details: 'Residential plots @ ₹16 Lakhs/katha. Possession: 2027'
+      details: 'Residential plots @ ₹10 Lakhs/katha. Possession: 2027'
     },
     { 
-      url: 'https://variable-lavender-j7pfx5258v.edgeone.app/ch1.png', 
+      url: 'blob:https://web.whatsapp.com/ae4c69ab-96a5-40b0-b9a3-01e57edfa763', 
       title: 'Surya Square', 
       location: 'Mirza Road, Bijoynagar',
       cat: 'Commercial',
