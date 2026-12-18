@@ -13,7 +13,7 @@ const GalleryPage = () => {
       title: 'Roodraksh Arham', 
       location: 'Bijoynagar',
       cat: 'Residential',
-      details: 'Premium flats @ ₹3800/sqft. Possession: 2026'
+      details: 'Premium flats @ ₹3800/sqft. Possession: Ready'
     },
     { 
       url: 'https://reasonable-sapphire-v7upkxxsaa.edgeone.app/cg3.png', 
@@ -23,14 +23,14 @@ const GalleryPage = () => {
       details: 'Luxury villas @ ₹5600/sqft. Possession: 2027'
     },
     { 
-      url: 'https://melted-ivory-zlaxphzh.edgeone.dev/', 
-      title: 'Surya Green Estate Kaziranga', 
+      url: 'https://melted-ivory-zlaxphzh.edgeone.dev/file.png', 
+      title: 'Surya Greens , Kaziranga', 
       location: 'Kaziranga',
       cat: 'Plots',
       details: 'Residential plots @ ₹10 Lakhs/katha. Possession: 2027'
     },
     { 
-      url: 'blob:https://web.whatsapp.com/ae4c69ab-96a5-40b0-b9a3-01e57edfa763', 
+      url: 'https://tasty-copper-y1kytmbv.edgeone.dev/file.png', 
       title: 'Surya Square', 
       location: 'Mirza Road, Bijoynagar',
       cat: 'Commercial',
@@ -48,7 +48,7 @@ const GalleryPage = () => {
       title: 'Kamalpur Industrial Estate', 
       location: 'North Guwahati',
       cat: 'Plots',
-      details: 'Industrial plots available. Possession: 2026'
+      details: 'Industrial plots available. Possession: 2027'
     }
   ];
 
