@@ -23,7 +23,7 @@ const GalleryPage = () => {
       details: 'Luxury villas @ ₹5600/sqft. Possession: 2027'
     },
     { 
-      url: 'https://kommodo.ai/i/AxaHWGEXOhCdwgWQFNoD', 
+      url: 'https://melted-ivory-zlaxphzh.edgeone.dev/', 
       title: 'Surya Green Estate Kaziranga', 
       location: 'Kaziranga',
       cat: 'Plots',
